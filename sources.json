@@ -596,6 +596,15 @@
       "weight": 0.8,
       "state": "Ontario",
       "city": "Toronto"
+    },
+    {
+      "name": "Otago Daily Times",
+      "url": "https://www.odt.co.nz/sitemaps/odt/rss",
+      "type": "mainstream",
+      "country": "NZ",
+      "weight": 0.72,
+      "state": "Otago",
+      "city": "Dunedin"
     }
   ]
 }
